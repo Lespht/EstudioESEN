@@ -14,8 +14,8 @@ del temario. No dependen entre sí: se puede abrir/compilar cualquier fase por s
 | [`fase1-logica-funciones/`](fase1-logica-funciones) | Lógica de control y funciones | ✅ Completa |
 | [`fase2-estructuras-datos/`](fase2-estructuras-datos) | Estructuras de datos (colecciones) | ✅ Completa |
 | [`fase3-poo/`](fase3-poo) | Programación Orientada a Objetos | ✅ Completa |
-| [`fase4-bd/`](fase4-bd) | Persistencia en base de datos | ⏳ Pendiente |
-| [`fase5-api/`](fase5-api) | API REST | ⏳ Pendiente |
+| [`fase4-bd/`](fase4-bd) | Persistencia en base de datos | ✅ Completa |
+| [`fase5-api/`](fase5-api) | API REST | ✅ Completa |
 | [`fase6-patrones/`](fase6-patrones) | Patrones de diseño | ⏳ Pendiente |
 
 Cada carpeta de fase pendiente tiene su propio `README.md` con el detalle de qué se va a
@@ -35,3 +35,13 @@ eliminando el límite `MAX_LIBROS`.
 
 Refactor a objetos: clase `Libro` (encapsulada, con constructor y getters) y `Biblioteca` como
 clase de instancia que mantiene un `ArrayList<Libro>`, con `Main` como punto de entrada.
+
+## Fase 4 — Persistencia en base de datos
+
+Se reemplaza el `ArrayList` en memoria por SQLite vía JDBC. Proyecto gestionado con Maven
+(`pom.xml`), con `ConexionBD` como capa de acceso a datos separada de `Biblioteca`.
+
+## Fase 5 — API REST
+
+La lógica de fase4 se expone como API REST con Javalin (puerto 7000), con endpoints para
+crear, listar y buscar libros, serializando JSON automáticamente.
