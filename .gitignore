@@ -1,6 +1,12 @@
 ### Java ###
 *.class
 
+### Maven ###
+target/
+
+### SQLite (runtime, generado al ejecutar fase4-bd/fase5-api) ###
+biblioteca.db
+
 ### IntelliJ IDEA ###
 .idea/
 *.iml
